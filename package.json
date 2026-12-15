@@ -1,11 +1,11 @@
 {
   "name": "vue-3d-swipes",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Thirteen interactive 3D swipe-to-confirm buttons for Vue 3, built with Three.js.",
   "type": "module",
   "license": "MIT",
   "author": "Miguel Ferreira",
-  "homepage": "https://github.com/miguel-arrf/vue-3d-swipes#readme",
+  "homepage": "https://site-vue-3d-swipes.vercel.app/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/miguel-arrf/vue-3d-swipes.git"
