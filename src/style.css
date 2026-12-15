@@ -1,0 +1,129 @@
+.little-swipe {
+  display: block;
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  max-width: 500px;
+  min-height: 44px;
+  aspect-ratio: 500/88;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  background: none;
+  color: inherit;
+  cursor: grab;
+  touch-action: pan-y pinch-zoom;
+  overflow: visible;
+  border-radius: 999px;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  appearance: none;
+  container-type: inline-size;
+}
+.little-swipe:focus-visible {
+  outline: 3px solid #3475c4;
+  outline-offset: 7px;
+}
+.little-swipe[data-grab] {
+  cursor: grabbing;
+}
+.little-swipe[data-done],
+.little-swipe[data-busy] {
+  cursor: default;
+}
+.little-swipe:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.little-swipe::before {
+  content: '';
+  position: absolute;
+  inset: 1% 0.6% 0;
+  border-radius: 999px;
+  box-shadow:
+    0 0.4cqw 0.67cqw #37251749,
+    0 1.45cqw 2.1cqw -0.55cqw #211a145f,
+    0 2cqw 4cqw -0.8cqw #45311a1b;
+}
+.little-swipe canvas {
+  display: block;
+  position: absolute;
+  top: -31.8182%;
+  left: -6%;
+  width: 112%;
+  height: 163.6364%;
+  max-width: none;
+  pointer-events: none;
+}
+.little-swipe .sw-fallback {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  color: white;
+  font:
+    760 5.2cqw 'Little Swipes',
+    system-ui,
+    sans-serif;
+  background: #cc2f26;
+}
+.little-swipe[data-scene='clean'] .sw-fallback {
+  background: #0b718e;
+}
+.little-swipe[data-scene='snooze'] .sw-fallback {
+  background: #303762;
+}
+.little-swipe .sw-fallback::after {
+  content: '›';
+  display: grid;
+  place-items: center;
+  position: absolute;
+  left: calc(4% + var(--sw-pos, 0%));
+  width: 14%;
+  aspect-ratio: 1;
+  background: white;
+  color: #282837;
+  border-radius: 100%;
+}
+.little-swipe[data-webgl] .sw-fallback {
+  visibility: hidden;
+}
+.little-swipe[data-scene='trim'] .sw-fallback {
+  background: #315d2b;
+}
+.little-swipe[data-scene='open'] .sw-fallback {
+  background: #ae4c15;
+}
+.little-swipe[data-scene='reveal'] .sw-fallback {
+  background: #593496;
+}
+.little-swipe[data-scene='paint'] .sw-fallback {
+  background: #8b4771;
+}
+.little-swipe[data-scene='cut'] .sw-fallback {
+  background: #006c66;
+}
+.little-swipe[data-scene='sail'] .sw-fallback {
+  background: #17528e;
+}
+.little-swipe[data-scene='golf'] .sw-fallback {
+  background: #347832;
+}
+.little-swipe[data-scene='padel'] .sw-fallback {
+  background: #1666ad;
+}
+.little-swipe[data-scene='cart'] .sw-fallback {
+  background: #48505c;
+}
+.little-swipe[data-scene='tree'] .sw-fallback {
+  background: #396683;
+}
+
+@font-face {
+  font-family: 'Little Swipes';
+  font-weight: 200 1000;
+  font-display: swap;
+  src: url('@fontsource-variable/nunito/files/nunito-latin-wght-normal.woff2') format('woff2');
+}

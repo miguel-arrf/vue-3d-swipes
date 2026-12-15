@@ -1,0 +1,72 @@
+{
+  "name": "vue-3d-swipes",
+  "version": "0.1.0",
+  "description": "Thirteen interactive 3D swipe-to-confirm buttons for Vue 3, built with Three.js.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Miguel Ferreira",
+  "homepage": "https://github.com/miguel-arrf/vue-3d-swipes#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/miguel-arrf/vue-3d-swipes.git"
+  },
+  "bugs": {
+    "url": "https://github.com/miguel-arrf/vue-3d-swipes/issues"
+  },
+  "keywords": [
+    "vue",
+    "vue3",
+    "nuxt",
+    "three.js",
+    "webgl",
+    "swipe",
+    "slide-to-confirm",
+    "button",
+    "animation"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./style.css": {
+      "types": "./dist/style.css.d.ts",
+      "default": "./dist/style.css"
+    }
+  },
+  "files": [
+    "dist",
+    "LICENSE-NUNITO",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "vite build && vue-tsc --declaration --emitDeclarationOnly --outDir dist && node -e \"require('node:fs').writeFileSync('dist/style.css.d.ts', 'export {}\\n')\"",
+    "typecheck": "vue-tsc --noEmit",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "playground": "vite playground --config vite.config.ts --host 127.0.0.1",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "three": "^0.180.0"
+  },
+  "peerDependencies": {
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@fontsource-variable/nunito": "^5.3.1",
+    "@vitejs/plugin-vue": "^6.0.11",
+    "jsdom": "^27.4.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.0",
+    "vue": "^3.5.46",
+    "vue-tsc": "^3.2.0"
+  }
+}
