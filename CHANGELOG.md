@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Moved the [live gallery](https://swipes.miguelferreira.tech/) to its own subdomain.
+
 ## 0.1.1
 
 - Linked the [live gallery](https://site-vue-3d-swipes.vercel.app/) from the README and set it as the npm homepage.

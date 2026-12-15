@@ -2,9 +2,9 @@
 
 Thirteen swipe-to-confirm buttons for Vue 3. Putt a ball, cut wrapping paper, or wind a string of lights around a Christmas tree. The scenes render live in Three.js and follow your finger in both directions.
 
-[**Try all 13 buttons live**](https://site-vue-3d-swipes.vercel.app/) · [Download the offline demo](https://github.com/miguel-arrf/vue-3d-swipes/releases/download/v0.1.0/Swipes.html)
+[**Try all 13 buttons live**](https://swipes.miguelferreira.tech/) · [Download the offline demo](https://github.com/miguel-arrf/vue-3d-swipes/releases/download/v0.1.0/Swipes.html)
 
-[![The 13 swipe buttons, including golf, padel, a cart, a Christmas tree, scissors and an icebreaker](https://raw.githubusercontent.com/miguel-arrf/vue-3d-swipes/main/docs/gallery.png)](https://site-vue-3d-swipes.vercel.app/)
+[![The 13 swipe buttons, including golf, padel, a cart, a Christmas tree, scissors and an icebreaker](https://raw.githubusercontent.com/miguel-arrf/vue-3d-swipes/main/docs/gallery.png)](https://swipes.miguelferreira.tech/)
 
 ## Install
 
